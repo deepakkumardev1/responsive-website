@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepak Rajput | Portfolio</title>
+
+  <link rel="stylesheet" href="responsive.css" />
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/9131/9131529.png" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Deepak<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark/Light Toggle -->
+        <button class="icon-btn" id="themeBtn" title="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <button class="btn small" id="hireBtn">Hire Me</button>
+
+        <button class="menu-btn" id="menuBtn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero container" id="home">
+    <div class="hero-left">
+      <p class="tag">👋 Hello, I'm</p>
+      <h1 class="title">Deepak Rajput</h1>
+
+      <!-- Typing Animation -->
+      <h2 class="subtitle">
+        <span id="typingText"></span><span class="cursor">|</span>
+      </h2>
+
+      <p class="desc">
+        I build responsive and modern websites using HTML, CSS and JavaScript.
+        Currently improving my skills & working on real projects.
+      </p>
+
+      <div class="hero-btns">
+        <a class="btn" href="#projects">View Projects</a>
+
+        <!-- Download CV -->
+        <a class="btn outline" href="Deepak-CV.pdf" download>
+          <i class="fa-solid fa-download"></i> Download CV
+        </a>
+      </div>
+
+      <div class="socials">
+  <a href="https://github.com/deepakkumardev1" target="_blank" aria-label="GitHub">
+    <i class="fa-brands fa-github"></i>
+  </a>
+
+  <a href="https://www.linkedin.com/in/deepak-kumar-3a1aa73a5" target="_blank" aria-label="LinkedIn">
+    <i class="fa-brands fa-linkedin"></i>
+  </a>
+
+  <a href="https://www.instagram.com/iamdeepakrajput__/" target="_blank" aria-label="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+</div>
+
+    </div>
+
+    <div class="hero-right">
+      <div class="profile-card">
+        <div class="profile-img">
+          <img src="deepakphoto.png" alt="profile" />
+        </div>
+        <div class="profile-info">
+          <h3>Available for Internship</h3>
+          <p>Aligarh, India</p>
+          <div class="mini-stats">
+            <div>
+              <h4>10+</h4>
+              <p>Mini Projects</p>
+            </div>
+            <div>
+              <h4>1+</h4>
+              <p>Months</p>
+            </div>
+            <div>
+              <h4>100%</h4>
+              <p>Learning</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section container" id="about">
+    <div class="section-head">
+      <h2>About Me</h2>
+      <p>Quick introduction about who I am and what I do.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-box reveal">
+        <h3>👨‍💻 Developer</h3>
+        <p>
+          I'm a student and frontend developer who loves building clean UI.
+          I focus on responsive design and user-friendly layouts.
+        </p>
+      </div>
+
+      <div class="about-box reveal">
+        <h3>🎯 Goal</h3>
+        <p>
+          My goal is to become a professional web developer and get an internship/job.
+          I'm learning daily and improving my projects.
+        </p>
+      </div>
+
+      <div class="about-box reveal">
+        <h3>⚡ Strength</h3>
+        <p>
+          Fast learner, consistent practice, and good understanding of HTML & CSS.
+          Now focusing on JavaScript & DOM.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="section container" id="skills">
+    <div class="section-head">
+      <h2>Skills</h2>
+      <p>Technologies I work with.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <i class="fa-brands fa-html5"></i>
+        <h3>HTML</h3>
+        <p>Semantic structure & SEO friendly layout</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <i class="fa-brands fa-css3-alt"></i>
+        <h3>CSS</h3>
+        <p>Flexbox, Grid, Animations, Responsive UI</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <i class="fa-brands fa-js"></i>
+        <h3>JavaScript</h3>
+        <p>Basics + DOM Manipulation (Learning)</p>
+      </div>
+
+      <div class="skill-card reveal">
+        <i class="fa-brands fa-github"></i>
+        <h3>GitHub</h3>
+        <p>Hosting projects and version control</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section container" id="projects">
+    <div class="section-head">
+      <h2>Projects</h2>
+      <p>Some of my best work.</p>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-top">
+          <h3>Amazon Clone</h3>
+          <span class="pill">HTML • CSS</span>
+        </div>
+        <p>
+          A responsive Amazon landing page clone with navbar, hero section and product grid.
+        </p>
+        <div class="project-btns">
+          <a class="btn small" href="#">Live</a>
+          <a class="btn small outline" href="#">Code</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <h3>Landing Page</h3>
+          <span class="pill">HTML • CSS</span>
+        </div>
+        <p>
+          A modern landing page with clean layout and responsive design.
+        </p>
+        <div class="project-btns">
+          <a class="btn small" href="#">Live</a>
+          <a class="btn small outline" href="#">Code</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-top">
+          <h3>Portfolio Website</h3>
+          <span class="pill">HTML • CSS • JS</span>
+        </div>
+        <p>
+          Personal portfolio website with smooth scrolling, active menu and animations.
+        </p>
+        <div class="project-btns">
+          <a class="btn small" href="#">Live</a>
+          <a class="btn small outline" href="#">Code</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section container" id="contact">
+    <div class="section-head">
+      <h2>Contact</h2>
+      <p>Let's connect and work together.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>📩 Get in Touch</h3>
+        <p><i class="fa-solid fa-envelope"></i> deepakrajput522003@gmail.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> Aligarh, Uttar Pradesh, India</p>
+        <p><i class="fa-brands fa-github"></i> github.com/deepakkumardev1</p>
+
+        
+      </div>
+     <form class="contact-form reveal"
+      action="https://formsubmit.co/deepakrajput522003@gmail.com"
+      method="POST">
+
+  <!-- Settings -->
+  <input type="hidden" name="_subject" value="New Message from Portfolio Website">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_next" value="https://deepakkumardev1.github.io/portfolio/#contact">
+
+
+  <div class="input-row">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+  </div>
+
+  <textarea name="message" placeholder="Your Message..." required></textarea>
+
+  <button class="btn" type="submit">Send Message</button>
+
+  <p class="note">*Message will be sent to my email</p>
+</form>
+
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Deepak Rajput. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
